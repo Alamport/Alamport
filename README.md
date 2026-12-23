@@ -1,13 +1,12 @@
 https://alamport.github.io/Personal-Website/
 
 - 👋 Hi, I’m Adin Lamport
-- 🌱 I’m currently studying Computer Science @ Tufts with minors in Finance and Japanese
-- 🎯 I'm working on creating a personal website using React
-- 📔 I'm currently learning AWS to take the cloud practicitioner certification test
+- 🌱 I graduated Tufts University with a degree in Computer Science + minors in Finance 
+- 🎯 I'm working on game development currently
 
 
 - 📫 How to reach me:
-  - adin.lamport@tufts.edu
+  - adin.lamport@verizon.net
   - <a href="https://www.linkedin.com/in/adinlamport"> LinkedIn </a>
 
 Hobbies:
